@@ -44,17 +44,17 @@ export default function Header() {
       <header className="bg-white shadow-md sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex justify-between items-center h-20">
-            {/* Brand text */}
+            {/* Logo */}
             <Link
               href={siteConfig.url}
               className="flex items-center shrink-0"
             >
-              <span className="text-2xl font-bold font-heading text-brand-primary">
-                Shorebreak
-              </span>
-              <span className="text-2xl font-bold font-heading text-brand-green ml-1">
-                Roofing
-              </span>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="https://shorebreakservices.com/wp-content/uploads/2025/09/shorebreak-logo-full-color.svg"
+                alt="Shorebreak Roofing"
+                className="h-14 w-auto"
+              />
             </Link>
 
             {/* Desktop nav */}
