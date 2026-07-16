@@ -159,7 +159,7 @@ Maintain proper clearance between tree branches and your roof surface. Nassau Co
 **Gutter Maintenance:**
 Implement monthly gutter cleaning during spring storm season, with immediate cleaning after significant storm events. Proper gutter function is essential for managing the intense rainfall common in Northeast Florida spring weather patterns.
 
-According to the National Roofing Contractors Association (https://www.nrca.net), regular maintenance can prevent up to 80% of roofing problems that typically develop during severe weather events.
+In our experience, most of the roofing problems that show up after severe weather trace back to small, known issues — loose flashing, lifted shingles, clogged gutters — that regular maintenance would have caught beforehand.
 
 > **Key Takeaway:** Consistent preventive maintenance creates a compound effect, with each inspection and minor repair contributing to overall storm readiness and system longevity.
 
